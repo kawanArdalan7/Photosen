@@ -24,6 +24,14 @@
     <li><a href="#proposed-solution">Proposed Solution</a></li>
     <li><a href="#built-with">Built With</a></li>
     <li>
+      <a href="#getting-started">Getting Started</a>
+      <ul>
+        <li><a href="#prerequisites">Prerequisities</a></li>
+        <li><a href="#installation">Installation</a></li>
+        <li><a href="#running-the-app">Running the App</a></li>
+      </ul>
+    </li>
+    <li>
       <a href="#how-it-works">How It Works</a>
       <ul>
         <li><a href="#flash-detection">Flash Detection</a></li>
@@ -92,6 +100,59 @@ The tool handles two distinct detection pipelines – flash detection and camera
 - [![NumPy][numpy-shield]][numpy-url]
 - [![OpenCV][opencv-shield]][opencv-url]
 - [![Tkinter][tkinter-shield]][tkinter-url]
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have **Python 3** installed. You can verify with:
+
+```bash
+python --version
+```
+
+Then install the required libraries:
+
+```bash
+pip install opencv-python numpy
+```
+
+> **Note:** `tkinter` is included with most standard Python installations. If it's missing, refer to your OS's Python distribution docs to install it.
+
+---
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/kawanArdalan7/Photosen.git
+```
+
+2. Navigate into the project directory:
+
+```bash
+cd Photosen
+```
+
+---
+
+### Running the App
+
+```bash
+py driver.py
+```
+
+Once launched:
+
+1. Use the **slider** to set your desired sensitivity threshold (recommended: 25 - 35 for photosensitivity screening)
+2. Click **Set Value** to confirm the threshold
+3. Select a **video file** to analyze via the file dialog
+4. Photosen will display either a **warning** or an **all-clear** message based on the results (it may take some time)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
